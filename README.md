@@ -13,7 +13,7 @@ Full-stack developer handling everything from the backend API and admin dashboar
 [![Tech stack](https://skillicons.dev/icons?i=laravel,py,ts,react,vue,flutter,firebase,postgres,redis,aws,linux)](https://skillicons.dev)
 
 | | |
-|---|---|
+
 | **Backend** | Laravel, Python, REST APIs, WebSockets |
 | **Frontend** | TypeScript, React, Vue |
 | **Mobile** | Flutter, Firebase |
