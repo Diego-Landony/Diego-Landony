@@ -1,18 +1,24 @@
-# Hola, Acá Diego! 👋
+## Diego Landony
 
-**Desarrollador Full Stack** ---
+Full-stack developer handling everything from the backend API and admin dashboard to the mobile app.
 
-### Mi stack:
+### Main projects
 
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![React](https://img.shields.io/badge/React-202327?style=for-the-badge&logo=react&logoColor=61DAFB)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+- **Customer loyalty & ordering:** Mobile app with points, rewards, coupons, push notifications, and Apple/Google Wallet passes, backed by a custom admin panel and REST API.
+- **Delivery driver app:** Companion app for the ordering platform handling real-time order dispatch and live GPS tracking.
+- **Digital signage:** Remote-managed TV playlists with video processing and real-time updates.
 
----
+### Tech stack
 
-### Contacto:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diego-landony-52083a304/)
+[![Tech stack](https://skillicons.dev/icons?i=laravel,py,ts,react,vue,flutter,firebase,postgres,redis,aws,linux)](https://skillicons.dev)
+
+| | |
+|---|---|
+| **Backend** | Laravel, Python, REST APIs, WebSockets |
+| **Frontend** | TypeScript, React, Vue |
+| **Mobile** | Flutter, Firebase |
+| **Data & Cloud** | PostgreSQL, MariaDB, Redis, AWS, Linux |
+
+### Contact
+
+[landony.dev](https://landony.dev) · [LinkedIn](https://www.linkedin.com/in/diego-landony-52083a304/)
